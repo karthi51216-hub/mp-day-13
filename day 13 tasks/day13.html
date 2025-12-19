@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>day 13 </title>
+    <link rel="stylesheet" href="day13.css">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+    <h1>task 1</h1>
+
+<nav> 
+    <div class="logo">MySite</div>
+     <ul class="nav-links"> 
+        <li><a href="#">Home</a></li>
+         <li><a href="#">About</a></li> 
+         <li><a href="#">Services</a></li> 
+         <li><a href="#">Contact</a></li> 
+        </ul> <div class="hamburger" onclick="toggleMenu()"> 
+            <span></span> <span></span> <span></span> 
+        </div> 
+    </nav>
+<hr>
+
+
+
+<h1>task 2 </h1>
+   
+ <div class="container">
+    <!-- Left side -->
+    <div class="left">
+      <!-- Overlay background grid -->
+      <div class="overlay-grid">
+        <div class="card"><h3>BG Card 1</h3><p>Background content</p></div>
+        <div class="card"><h3>BG Card 2</h3><p>Background content</p></div>
+        <div class="card"><h3>BG Card 3</h3><p>Background content</p></div>
+      </div>
+
+      <!-- Foreground 2-card grid -->
+      <div class="grid-2">
+        <div class="card"><h3>Card 1</h3><p>Content of Card 1</p></div>
+        <div class="card"><h3>Card 2</h3><p>Content of Card 2</p></div>
+      </div>
+
+      <!-- Foreground 1-card grid -->
+      <div class="grid-1">
+        <div class="card"><h3>Card 3</h3><p>Content of Card 3</p></div>
+      </div>
+    </div>
+       <!-- Right side -->
+    <div class="right">
+      <div class="card"><h3>Card 1</h3><p>Content of Card 1</p></div>
+      <div class="card"><h3>Card 2</h3><p>Content of Card 2</p></div>
+      <div class="card"><h3>Card 3</h3><p>Content of Card 3</p></div>
+    </div>
+  </div>
+<hr>
+
+<h1>task 3 </h1>
+
+<!-- Layout 1: 4x2 Grid -->
+<div class="gallery-container">
+  <h2 class="gallery-title">Product Gallery</h2>
+  <div class="product-grid grid-4x2">
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 1">
+      <h3>Product 1</h3>
+      <p class="price">Price: Rs.19.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 2">
+      <h3>Product 2</h3>
+      <p class="price">Price: Rs.19.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 3">
+      <h3>Product 3</h3>
+      <p class="price">Price: Rs.29.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 4">
+      <h3>Product 4</h3>
+      <p class="price">Price: Rs.29.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 5">
+      <h3>Product 5</h3>
+      <p class="price">Price: Rs.39.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 6">
+      <h3>Product 6</h3>
+      <p class="price">Price: Rs.39.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 7">
+      <h3>Product 7</h3>
+      <p class="price">Price: Rs.49.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 8">
+      <h3>Product 8</h3>
+      <p class="price">Price: Rs.49.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Layout 2: 2x3 Grid -->
+<div class="gallery-container">
+  <h2 class="gallery-title">Product Gallery</h2>
+  <div class="product-grid grid-2x3">
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 1">
+      <h3>Product 1</h3>
+      <p class="price">Price: Rs.10.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 2">
+      <h3>Product 2</h3>
+      <p class="price">Price: Rs.13.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 3">
+      <h3>Product 3</h3>
+      <p class="price">Price: Rs.20.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 4">
+      <h3>Product 4</h3>
+      <p class="price">Price: Rs.29.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 5">
+      <h3>Product 5</h3>
+      <p class="price">Price: Rs.35.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 6">
+      <h3>Product 6</h3>
+      <p class="price">Price: Rs.39.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Layout 3: Vertical Single Column -->
+<div class="gallery-container">
+  <h2 class="gallery-title">Product Gallery</h2>
+  <div class="product-grid grid-vertical">
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 1">
+      <h3>Product 1</h3>
+      <p class="price">Price: Rs.19.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 2">
+      <h3>Product 2</h3>
+      <p class="price">Price: Rs.19.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=200&fit=crop" alt="Product 3">
+      <h3>Product 3</h3>
+      <p class="price">Price: Rs.29.00</p>
+    </div>
+  </div>
+</div>
+
+<hr>
+
+
+<h1>task 4 </h1>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Our Landing Page</h1>
+    <p>Discover amazing features and grow with us.</p>
+    <button>Get Started</button>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="feature">
+      <h3>Feature One</h3>
+      <p>Simple, clean, and effective solutions for your needs.</p>
+    </div>
+    <div class="feature">
+      <h3>Feature Two</h3>
+      <p>Responsive layouts that look great on any device.</p>
+    </div>
+    <div class="feature">
+      <h3>Feature Three</h3>
+      <p>Fast, lightweight, and easy to customize.</p>
+    </div>
+  </section>
+
+<hr>
+
+<h1>task 5 </h1>
+
+  <section class="pricing" aria-labelledby="pricing-title">
+    <header class="pricing-header">
+      <h2 id="pricing-title">Simple, transparent pricing</h2>
+      <p>Choose the plan that fits your needs — upgrade anytime.</p>
+    </header>
+
+    <div class="cards">
+     
+      <article class="card" aria-label="Basic plan">
+        <h3 class="plan">Basic</h3>
+        <p class="subtext">For personal projects</p>
+        <p class="price">₹299<span>/month</span></p>
+        <ul class="features">
+          <li>5 projects</li>
+          <li>Community support</li>
+          <li>Basic analytics</li>
+        </ul>
+        <a href="#" class="btn" aria-label="Choose Basic plan">Choose Basic</a>
+      </article>
+'
+
+      <article class="card popular" aria-label="Standard plan (most popular)">
+        <h3 class="plan">Standard</h3>
+        <p class="subtext">For growing teams</p>
+        <p class="price">₹699<span>/month</span></p>
+        <ul class="features">
+          <li>Unlimited projects</li>
+          <li>Priority email support</li>
+          <li>Advanced analytics</li>
+        </ul>
+        <a href="#" class="btn" aria-label="Choose Standard plan">Choose Standard</a>
+      </article>
+
+     
+      <article class="card" aria-label="Premium plan">
+        <h3 class="plan">Premium</h3>
+        <p class="subtext">For professionals</p>
+        <p class="price">₹1299<span>/month</span></p>
+        <ul class="features">
+          <li>Dedicated account manager</li>
+          <li>24/7 phone support</li>
+          <li>Custom integrations</li>
+        </ul>
+  <a href="#" class="btn" aria-label="Choose Premium plan">Choose Premium</a>
+      </article>
+    </div>
+  </section>
+
+  <hr>
+
+<h1>task 6 </h1>
+
+  <h2>Customer Testimonials</h2>
+  <div class="testimonial-slider">
+    <div class="testimonial">
+      <h3>John Doe</h3>
+      <p>"This product changed my life! Highly recommend to everyone."</p>
+    </div>
+    <div class="testimonial">
+      <h3>Jane Smith</h3>
+      <p>"Amazing service and great support team. Five stars!"</p>
+    </div>
+    <div class="testimonial">
+      <h3>Michael Lee</h3>
+      <p>"Very easy to use and beautifully designed."</p>
+    </div>
+    <div class="testimonial">
+      <h3>Sarah Kim</h3>
+      <p>"Affordable and reliable. I’m very satisfied."</p>
+    </div>
+  </div>
+
+  <hr>
+
+  <h1>task 7 </h1>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Contact Info</h3>
+        <ul>
+          <li>Email: info@vetritech.com</li>
+          <li>Phone: +91 98765 43210</li>
+          <li>Address: Kovilpatti, Tamil Nadu</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#">F</a>
+          <a href="#">T</a>
+          <a href="#">I</a>
+          <a href="#">L</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="confidential">
+      Private & Confidential : Vetri Technology Solutions
+    </div>
+  </footer>
+
+  <hr>
+
+
+  <h1>task 8 </h1>
+    <h1>Meet Our Team</h1>
+  <div class="team-container">
+    <!-- Team Member 1 -->
+    <div class="team-card">
+      <img src="avathor 1.jpg"   alt="Member Photo">
+      <div class="team-info">
+        <h3>John Doe</h3>
+        <p>Project Manager</p>
+      </div>
+      <div class="overlay">
+        <p>Experienced leader in agile projects.</p>
+        <div>
+          <a href="#"><i class="fab  fa-google"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+        <!-- Team Member 2 -->
+    <div class="team-card">
+      <img src="avathor 2.jpg" alt="Member Photo">
+      <div class="team-info">
+        <h3>Jane Smith</h3>
+        <p>UI/UX Designer</p>
+      </div>
+      <div class="overlay">
+        <p>Passionate about clean design & usability.</p>
+        <div>
+          <a href="#"><i class="fab  fa-google"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+  <!-- Team Member 3 -->
+    <div class="team-card">
+      <img src="avathor 3.jpg" alt="Member Photo">
+      <div class="team-info">
+        <h3>Michael Lee</h3>
+        <p>Frontend Developer</p>
+      </div>
+      <div class="overlay">
+        <p>Loves building responsive web apps.</p>
+        <div>
+          <a href="#"><i class="fab  fa-google"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+     <!-- Team Member 4 -->
+    <div class="team-card">
+      <img src="avathor 4.jpg" alt="Member Photo">
+      <div class="team-info">
+        <h3>Sara Khan</h3>
+        <p>Backend Engineer</p>
+      </div>
+      <div class="overlay">
+        <p>Expert in APIs & databases.</p>
+        <div>
+          <a href="#"><i class="fab  fa-google"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+</body>
+</html>
